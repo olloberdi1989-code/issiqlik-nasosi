@@ -1,0 +1,1 @@
+# issiqlik-nasosi
