@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Issiqlik nasosi</title>
-<meta name="claude:search" content="Animated heat pump scene: snowy street outside, a wall, and an indoor wall-mounted controller showing flow temperature, heat output, electric power, current and COP. Drag outdoor temperature and flow temperature and watch output and COP fall as it gets colder or the flow gets hotter. Air-to-water heat pump simulator, COP demo.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ISITISH — Heat Engineering">
 <meta property="og:title" content="Issiqlik nasosi 16 kVt — sovuqda qancha quvvat beradi?">
@@ -14,6 +13,7 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="https://olloberdi1989-code.github.io/issiqlik-nasosi/icon.png">
+<meta name="claude:search" content="Animated heat pump scene: snowy street outside, a wall, and an indoor wall-mounted controller showing flow temperature, heat output, electric power, current and COP. Drag outdoor temperature and flow temperature and watch output and COP fall as it gets colder or the flow gets hotter. Air-to-water heat pump simulator, COP demo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -48,7 +48,7 @@ h1{font:700 clamp(22px,3.2vw,34px)/1.1 "Inter Tight",sans-serif;margin:6px 0 12p
   <div class="bt"><b><span>I</span>SITISH</b><small>Tizimini loyihalashtirish va muhandislik xizmatlari</small></div>
   <div class="he"><i>HEAT</i> <em>ENGINEERING</em></div>
 </header>
-<h1>Issiqlik nasosi 16 kVt: sovuq va podachada qancha quvvat beradi</h1>
+<h1>Issiqlik nasosi <span class="pnT">16</span> kVt: sovuq va podachada qancha quvvat beradi</h1>
 
 <style>
 .scene{position:relative;display:grid;grid-template-columns:minmax(0,40fr) minmax(0,5fr) minmax(0,55fr);height:clamp(400px,62vh,600px);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px #0003}
@@ -106,7 +106,7 @@ h1{font:700 clamp(22px,3.2vw,34px)/1.1 "Inter Tight",sans-serif;margin:6px 0 12p
     <div class="itemp"><small>Xona</small>+20 °C</div>
     <div class="pult" role="status" aria-live="polite">
       <div class="scr">
-        <div class="hd"><span>ISSIQLIK NASOSI 16 kVt</span><span id="mode">ISITISH</span></div>
+        <div class="hd"><span>ISSIQLIK NASOSI <i class="pnT" style="font-style:normal">16</i> kVt</span><span id="mode">ISITISH</span></div>
         <div class="lb"><span>Issiqlik quvvati</span><i id="dP"></i></div>
         <b class="bn" id="pP"></b>
         <div class="pbar"><i id="pb"></i></div>
@@ -168,7 +168,7 @@ input[type=range]{height:40px}
 }
 @media(max-width:600px) and (max-height:640px){.bn{font-size:26px!important}.gauge,.pbar{margin:3px 0 2px!important}.rw{padding:0!important}.lb{font-size:11px}.sb{width:40px;height:40px}.c label b{font-size:18px}#pre{display:none}}
 </style>
-<div class="expl"><b>16 kVt</b> — zavod ko‘rsatkichi (ko‘cha <b>+7&nbsp;°C</b>, podacha <b>55&nbsp;°C</b>). <b>Sovuq kuchaysa</b> yoki <b>podacha ko‘tarilsa</b> — kVt va COP (КПД) pasayadi.</div>
+<div class="expl"><b><i class="pnT" style="font-style:normal">16</i> kVt</b> — zavod ko‘rsatkichi (ko‘cha <b>+7&nbsp;°C</b>, podacha <b>55&nbsp;°C</b>). <b>Sovuq kuchaysa</b> yoki <b>podacha ko‘tarilsa</b> — kVt va COP (КПД) pasayadi.</div>
 <div class="ctl">
   <div class="c w"><label>Tashqi harorat <b id="vTa"></b></label>
     <div class="row"><button class="sb" data-t="ta" data-d="-1" aria-label="sovuqroq">−</button><input id="ta" type="range" min="-25" max="15" step="1" value="7"><button class="sb" data-t="ta" data-d="1" aria-label="iliqroq">+</button></div></div>
@@ -193,7 +193,101 @@ input[type=range]{height:40px}
 .hint{display:none;text-align:center;font-size:13px;color:var(--mut);margin:6px 0 0}
 @media(max-width:600px){.hint{display:block}}
 </style>
-<p class="hint">↓ Pastda: manbalar va hisob asoslari</p>
+<p class="hint">↓ Pastda: elektr sarfi, oylik to‘lov va jadvallar</p>
+<style>
+.en{max-width:760px;margin:0 auto;padding:18px max(3vw,12px) 0}
+.en .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:12px}
+.en h2{font:700 20px/1.2 "Inter Tight",system-ui,sans-serif;margin:0 0 4px}
+.en .sm{font-size:13px;color:var(--mut)}
+.kl{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kl:last-child{border-bottom:0}
+.kl span{color:var(--mut)}
+.kl b{font:700 18px "Inter Tight",system-ui,sans-serif;text-align:right;white-space:nowrap}
+.kl b small{display:block;white-space:normal;font:500 12.5px Inter,sans-serif;color:var(--mut)}
+.kl.hl b{font-size:22px;color:#e2412b}
+.kl.tot{border-top:2px solid var(--ink);border-bottom:0;margin-top:2px}
+.kl.tot b{font-size:21px}
+.mt{width:100%;border-collapse:collapse;font-size:13px}
+.mt th,.mt td{padding:6px 3px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.mt th:first-child,.mt td:first-child{text-align:left}
+.mt th{color:var(--mut);font-weight:600;font-size:12px}
+.mt tr.av td{font-weight:700}
+.en details{margin-top:10px}.en summary{cursor:pointer;font-weight:600;padding:6px 0;color:var(--mut)}
+.en .row{margin-top:6px}
+</style>
+<section class="en">
+ <div class="box">
+  <h2>Elektr sarfi va to‘lov</h2>
+  <div class="c" style="margin-top:8px"><label>Issiqlik yo‘qotishi (−14&nbsp;°C&nbsp;da) <b id="hQv"></b></label>
+   <div class="row"><button class="sb" data-t="hq" data-d="-1" aria-label="kamaytirish">−</button><input id="hq" type="range" min="4" max="60" step="1" value="15"><button class="sb" data-t="hq" data-d="1" aria-label="oshirish">+</button></div></div>
+  <div class="c" style="margin-top:8px"><label>Nasos nominali (+7&nbsp;/&nbsp;55&nbsp;°C) <b id="pnV"></b></label>
+   <div class="row"><button class="sb" data-t="pn" data-d="-1" aria-label="kamaytirish">−</button><input id="pn" type="range" min="4" max="30" step="1" value="16"><button class="sb" data-t="pn" data-d="1" aria-label="oshirish">+</button></div></div>
+ </div>
+ <div class="box">
+  <h2 id="nT"></h2>
+  <div class="kl hl"><span>Uyning issiqlik yo‘qotishi</span><b id="n1"></b></div>
+  <div class="kl"><span>Nasos beradi</span><b id="n2"></b></div>
+  <div class="kl"><span>Sutkasiga elektr</span><b id="n3"></b></div>
+  <div class="kl"><span>Oy shunday bo‘lsa (30 kun)</span><b id="n4"></b></div>
+ </div>
+ <div class="box">
+  <h2>Butun mavsum — Farg‘ona ob-havosi</h2>
+  <div class="sm">16-noyabr – 31-mart (136 kun), ko‘p yillik o‘rtacha harorat bo‘yicha</div>
+  <div id="mL"></div>
+  <details><summary>Batafsil: harorat va tarif</summary>
+   <div style="overflow-x:auto"><table class="mt" id="eT"></table></div>
+   <div style="overflow-x:auto;margin-top:10px"><table class="mt" id="eW"></table></div>
+   <div class="sm" style="margin-top:8px">Har kun alohida hisoblanadi: kunlar orasidagi ±4 °C tebranish va kecha-kunduz farqi bilan. Manba: pogodaiklimat.ru (Farg‘ona, 38618).</div>
+   <div style="overflow-x:auto;margin-top:10px"><table class="mt" id="eTar"></table></div>
+   <div class="sm" style="margin-top:6px">Tarif: aholi, 2026-yil 1-iyundan, pog‘onali. Faqat issiqlik nasosi sarfi (uyning boshqa sarfisiz).</div>
+  </details>
+ </div>
+</section>
+
+<style>
+.jd{max-width:1100px;margin:0 auto;padding:26px 0 30px}
+.jd h2{font:800 26px/1.15 "Inter Tight",system-ui,sans-serif;margin:0 12px 4px}
+.jd .sm{font-size:14px;color:var(--mut);margin:0 12px 10px}
+.car{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 7% 26px;perspective:1100px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.sl{flex:0 0 88%;max-width:480px;scroll-snap-align:center;padding:0 8px;min-width:0}
+.sl figure{margin:0;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 18px 40px #00463c40,0 2px 6px #0002;transform-origin:50% 60%;transition:transform .15s linear,opacity .15s linear,filter .15s linear;will-change:transform}
+.sl img{display:block;width:100%;height:auto;aspect-ratio:1080/1350;cursor:zoom-in}
+.cn{display:flex;align-items:center;justify-content:center;gap:14px}
+.cn button.ar{width:46px;height:46px;border-radius:50%;border:0;background:#00463c;color:#fff;font:700 22px Inter;cursor:pointer}
+.dots{display:flex;gap:8px}.dots button{width:10px;height:10px;border-radius:5px;border:0;background:var(--line);padding:0;cursor:pointer;transition:width .3s,background .3s}
+.dots button[aria-current=true]{width:28px;background:#e2412b}
+.cap{text-align:center;font:700 16px "Inter Tight",system-ui,sans-serif;margin:10px 12px 0;min-height:22px}
+.sx{max-width:480px;margin:10px auto 0;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:16px;font-size:15px}
+.sx-l{margin:0 0 8px;font-weight:700}
+.sx-t{border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.sx-r{display:grid;grid-template-columns:1fr 1fr 1fr;padding:7px 10px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.sx-r:first-child{border-top:0}.sx-r span:not(:first-child){text-align:right}
+.sx-h{background:#00463c;color:#fff;font-weight:700;font-size:13px}
+.sx-w{background:light-dark(#fdecea,#3a1612);color:light-dark(#b3261e,#ff8a7a)}
+.sx-w span:first-child::after{content:" ⚡"}
+.sx-tot{display:grid;grid-template-columns:1fr 1fr 1fr;padding:9px 10px;margin-top:6px;border-radius:10px;background:light-dark(#e6f2ef,#0f2a25);font-weight:700}
+.sx-tot b{text-align:right;color:light-dark(#00463c,#7fd6c2)}
+.sx-n{margin:8px 0 0;font-size:13.5px;color:var(--mut)}
+.lbx{position:fixed;inset:0;background:#000d;z-index:50;display:none;align-items:center;justify-content:center;padding:12px;overflow:auto}
+.lbx.on{display:flex}.lbx img{max-width:100%;max-height:100%;border-radius:12px}
+.lbx button{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font:700 22px Inter;cursor:pointer}
+</style>
+<section class="jd" id="jadvallar">
+  <h2>Xaridorlar uchun jadvallar</h2>
+  <div class="sm">Yonga suring ← → · rasmni bosib kattalashtiring</div>
+  <div class="car" id="car" tabindex="0" aria-label="Jadvallar">
+    <div class="sl" data-c="Quvvat va COP"><figure><img src="jadval1.webp" alt="16 kVt issiqlik nasosi — sovuqda quvvat va COP"></figure><template><p class="sx-l">16 kVt nasos sovuqda qancha beradi (podacha 55 °C):</p><div class="sx-t"><div class="sx-r sx-h"><span>Ko‘chada</span><span>Quvvat</span><span>Samara</span></div><div class="sx-r"><span>+7 °C</span><span>16,0 kVt</span><span>COP 3,1</span></div><div class="sx-r"><span>−3 °C</span><span>13,8 kVt</span><span>COP 2,4</span></div><div class="sx-r"><span>−7 °C</span><span>12,7 kVt</span><span>COP 2,1</span></div><div class="sx-r"><span>−15 °C</span><span>10,6 kVt</span><span>COP 1,9</span></div><div class="sx-r"><span>−20 °C</span><span>9,4 kVt</span><span>COP 1,8</span></div></div><p class="sx-n">COP 3 — 1 kVt tokdan 3 kVt issiqlik. Podacha past bo‘lsa, COP yuqori va tok kam.</p></template></div>
+    <div class="sl" data-c="Issiq pol — elektr sarfi"><figure><img src="jadval2.webp" alt="Issiq pol — elektr sarfi va to‘lov"></figure><template><p class="sx-l">Issiq pol, podacha 40 °C — tok sarfi:</p><div class="sx-t"><div class="sx-r sx-h"><span>Ko‘chada</span><span>Kuniga</span><span>Oyiga</span></div><div class="sx-r"><span>+7 °C</span><span>33 kVt·s</span><span>940 ming</span></div><div class="sx-r"><span>+2 °C</span><span>55 kVt·s</span><span>1,97 mln</span></div><div class="sx-r"><span>−3 °C</span><span>89 kVt·s</span><span>3,61 mln</span></div><div class="sx-r"><span>−7 °C</span><span>128 kVt·s</span><span>5,49 mln</span></div><div class="sx-r sx-w"><span>−10 °C</span><span>150 kVt·s</span><span>6,57 mln</span></div><div class="sx-r sx-w"><span>−15 °C</span><span>241 kVt·s</span><span>11,6 mln</span></div></div><p class="sx-n">Oyiga — shu harorat butun oy tursa. ⚡ qizil qatorlar: TEN yordamga qo‘shiladi.</p></template></div>
+    <div class="sl" data-c="Radiator — elektr sarfi"><figure><img src="jadval3.webp" alt="Radiator — elektr sarfi va to‘lov"></figure><template><p class="sx-l">Radiator, podacha 55 °C — tok sarfi:</p><div class="sx-t"><div class="sx-r sx-h"><span>Ko‘chada</span><span>Kuniga</span><span>Oyiga</span></div><div class="sx-r"><span>+7 °C</span><span>49 kVt·s</span><span>1,68 mln</span></div><div class="sx-r"><span>+2 °C</span><span>76 kVt·s</span><span>2,98 mln</span></div><div class="sx-r"><span>−3 °C</span><span>112 kVt·s</span><span>4,72 mln</span></div><div class="sx-r"><span>−7 °C</span><span>148 kVt·s</span><span>6,44 mln</span></div><div class="sx-r sx-w"><span>−10 °C</span><span>189 kVt·s</span><span>8,62 mln</span></div><div class="sx-r sx-w"><span>−15 °C</span><span>274 kVt·s</span><span>13,44 mln</span></div></div><p class="sx-n">Radiatorda issiq polga qaraganda ~15–30 % ko‘proq tok ketadi.</p></template></div>
+    <div class="sl" data-c="Podacha 60 va 65 °C"><figure><img src="jadval5.webp" alt="Podacha 60 va 65 °C — elektr sarfi va to‘lov"></figure><template><p class="sx-l">Ko‘chada −7 °C, podacha oshganda:</p><div class="sx-t"><div class="sx-r sx-h"><span>Podacha</span><span>Kuniga</span><span>Oyiga</span></div><div class="sx-r"><span>55 °C</span><span>148 kVt·s</span><span>6,44 mln</span></div><div class="sx-r"><span>60 °C</span><span>161 kVt·s</span><span>7,07 mln</span></div><div class="sx-r"><span>65 °C</span><span>183 kVt·s</span><span>8,30 mln</span></div></div><p class="sx-n">Har +5 °C — tok taxminan 10–13 % ko‘p. 55 → 65 °C: oyiga ~1,9 mln so‘m ortiqcha.</p></template></div>
+    <div class="sl" data-c="Butun qish — oyma-oy to‘lov"><figure><img src="jadval4.webp" alt="Butun qish — oyma-oy elektr to‘lovi"></figure><template><p class="sx-l">Butun qish (16-noyabr – 31-mart):</p><div class="sx-t"><div class="sx-r sx-h"><span>Oy</span><span>Issiq pol</span><span>Radiator</span></div><div class="sx-r"><span>Noyabr</span><span>502 ming</span><span>771 ming</span></div><div class="sx-r"><span>Dekabr</span><span>2,17 mln</span><span>3,15 mln</span></div><div class="sx-r"><span>Yanvar</span><span>2,59 mln</span><span>3,63 mln</span></div><div class="sx-r"><span>Fevral</span><span>1,64 mln</span><span>2,48 mln</span></div><div class="sx-r"><span>Mart</span><span>761 ming</span><span>1,28 mln</span></div></div><div class="sx-tot"><span>Jami mavsum</span><b>7,66 mln</b><b>11,31 mln</b></div><p class="sx-n">Issiq pol taxminan 32 % arzon. O‘rtacha oyiga: 1,7 mln va 2,5 mln so‘m.</p></template></div>
+  </div>
+  <div class="cn"><button class="ar" id="cP" aria-label="Oldingi">‹</button><div class="dots" id="cD"></div><button class="ar" id="cN" aria-label="Keyingi">›</button></div>
+  <div class="cap" id="cC"></div>
+  <div class="sx" id="cX"></div>
+</section>
+<div class="lbx" id="lb" role="dialog" aria-label="Rasm"><button aria-label="Yopish">×</button><img alt=""></div>
 <section class="src" id="manbalar">
 <h2>Ma’lumotlar qayerdan olingan va nimaga asoslangan</h2>
 <p>Ilova haqiqiy issiqlik nasoslarining zavod sinov ma’lumotlari asosida ishlaydi. Raqamlar o‘ylab topilmagan: ular Yevropa standarti <b>EN 14511</b> bo‘yicha laboratoriyada o‘lchangan va ishlab chiqaruvchilar rasmiy hujjatlarida e’lon qilgan qiymatlardan hisoblangan.</p>
@@ -252,7 +346,7 @@ const bil=(g,a,w)=>{const[i,p]=ix(TA,a),[j,q]=ix(TW,w);return g[i][j]*(1-p)*(1-q
 const maxW=a=>a>=-10?75:a>=-20?75+(a+10):65+2*(a+20);
 function calc(a,w,pn){const k=pn/PM[2][2];let p=bil(PM,a,w);if(a<-7)p*=1-0.02*(-7-a);if(a>7)p*=1+0.01*(a-7);const cop=bil(ETA,a,w)*car(a,w);p*=k;return{p,cop,e:p/cop,ok:w<=maxW(a)}}
 
-const $=id=>document.getElementById(id);
+const $=id=>document.getElementById(id);let PN=16;
 $("ta").value=7;$("tw").value=55;
 const f=(x,d=1)=>x.toFixed(d).replace(".",",");
 const dlt=(v,b)=>{const d=Math.round((v/b-1)*100);if(d===0)return`<span style="color:#8fb59d">nominal</span>`;return`<span style="color:${d<0?"#ff8a73":"#9be38f"}">${d>0?"+":""}${d}%</span>`};
@@ -271,7 +365,7 @@ U.innerHTML=`<defs><linearGradient id="cs" x1="0" x2="0" y1="0" y2="1"><stop off
 <g stroke="#6b767c" stroke-width="2">${Array.from({length:9},(_,i)=>`<line x1="78" x2="262" y1="${300+i*18}" y2="${300+i*18}"/>`).join("")}</g>
 <g id="fan" style="transform-origin:170px 372px">${[0,120,240].map(r=>`<path d="M170 372 C 150 320, 200 300, 215 330 Z" fill="#8c979d" transform="rotate(${r} 170 372)"/>`).join("")}<circle cx="170" cy="372" r="14" fill="#c9d0d4"/></g>
 <rect id="frost" x="70" y="282" width="200" height="180" rx="90" fill="#eaf6ff" opacity="0"/>
-<rect x="278" y="282" width="72" height="96" rx="8" fill="#00463c"/><text x="314" y="322" text-anchor="middle" font-weight="800" font-size="30" fill="#fff" font-family="Inter Tight,Inter,sans-serif">16</text><text x="314" y="346" text-anchor="middle" font-weight="700" font-size="16" fill="#e6f5c8" font-family="Inter,sans-serif">kVt</text><text x="314" y="368" text-anchor="middle" font-size="11" fill="#cfe5c2" font-family="Inter,sans-serif">R290</text>
+<rect x="278" y="282" width="72" height="96" rx="8" fill="#00463c"/><text x="314" y="322" text-anchor="middle" font-weight="800" font-size="30" fill="#fff" font-family="Inter Tight,Inter,sans-serif"><tspan id="stk">16</tspan></text><text x="314" y="346" text-anchor="middle" font-weight="700" font-size="16" fill="#e6f5c8" font-family="Inter,sans-serif">kVt</text><text x="314" y="368" text-anchor="middle" font-size="11" fill="#cfe5c2" font-family="Inter,sans-serif">R290</text>
 <path id="pS" d="M360 410 H400" stroke="#e5533d" stroke-width="12" fill="none"/>
 <path id="pR" d="M360 445 H400" stroke="#3b82c4" stroke-width="12" fill="none"/>
 <g id="steam"></g>`;
@@ -284,19 +378,19 @@ $("room").innerHTML=`<rect x="0" y="560" width="550" height="40" fill="#b08968"/
 <g id="heat"></g>`;
 const pf=[$("pS"),$("pR")];
 
-function draw(){const a=+$("ta").value,w=+$("tw").value,pn=16;
+function draw(){const a=+$("ta").value,w=+$("tw").value,pn=PN;document.querySelectorAll(".pnT").forEach(e=>e.textContent=PN);$("stk").textContent=PN;
  
  const r=calc(a,w,pn),b=calc(7,55,pn),run=r.ok;
  $("vTa").textContent=(a>0?"+":"")+a+" °C";$("vTw").textContent=w+" °C";$("oT").textContent=(a>0?"+":"")+a+" °C";$("pTw").textContent=w+" °C";
  const P=run?r.p:0,E=run?r.e:0;
  $("pCop").textContent=run?f(r.cop,2):"—";$("dCop").innerHTML=run?dlt(r.cop,b.cop):"";
- $("pb").style.width=Math.min(100,P/pn*100)+"%";$("pP").innerHTML=f(P,1)+'<small style="font-size:.45em;color:#8fb59d"> kVt / 16 kVt</small>';$("dP").innerHTML=run?dlt(r.p,b.p):"";
+ $("pb").style.width=Math.min(100,P/pn*100)+"%";$("pP").innerHTML=f(P,1)+'<small style="font-size:.45em;color:#8fb59d"> kVt / '+PN+' kVt</small>';$("dP").innerHTML=run?dlt(r.p,b.p):"";
  $("pE").textContent=f(E,2)+" kVt";$("pG").textContent=f(P*0.86/5,2)+" m³/soat";
  const c=run?r.cop:0,col=c>=3.5?"#5fd17a":c>=2.5?"#f2c94c":"#ff6f59";
  $("cg").style.width=Math.min(100,c/6*100)+"%";$("cg").style.background=col;$("pCop").style.color=run?col:"#888";
  const st=$("pSt");
  if(!run){st.className="st err";st.textContent=`Chegara! ${a} °C da maks. podacha ≈ ${maxW(a)} °C — kompressor to‘xtadi, TEN ishlaydi`;$("mode").textContent="AVARIYA"}
- else{st.className="st";st.textContent=`Nominal 16 kVt dan ${Math.round(r.p/pn*100)}%`;$("mode").textContent=a<3?"ISITISH · ottayka":"ISITISH"}
+ else{st.className="st";st.textContent=`Nominal ${PN} kVt dan ${Math.round(r.p/pn*100)}%`;$("mode").textContent=a<3?"ISITISH · ottayka":"ISITISH"}
  /* animatsiya */
  const load=run?Math.min(1,r.p/pn):0;
  $("fan").style.animation=run?`spin ${(1.4-load*1.05).toFixed(2)}s linear infinite`:"none";
@@ -320,7 +414,55 @@ function tick(){const W=cv.width,H=cv.height,d=devicePixelRatio;cx.clearRect(0,0
  cx.fillStyle="#fff";cx.strokeStyle="#cfe3ff88";
  for(const p of fl){if(rain){p.y+=p.v*9;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(p.x-2*d,p.y+10*d);cx.stroke()}else{p.y+=p.v;p.x+=Math.sin(p.y/30)*.4*d;cx.globalAlpha=.85;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill()}if(p.y>H){p.y=-5;p.x=Math.random()*W}}
  cx.globalAlpha=1;requestAnimationFrame(tick)}
-draw();tick();
+
+/* mavsumiy elektr */
+const TAR=[[200,650],[500,900],[1000,1100],[5000,1600],[10000,1900],[Infinity,2200]];
+function bill(k){let c=0,prev=0;for(const[lim,pr]of TAR){if(k<=prev)break;c+=(Math.min(k,lim)-prev)*pr;prev=lim}return c}
+const nf=x=>Math.round(x).toLocaleString("ru-RU").replace(/\u00a0/g," ");
+const mln=x=>x>=1e6?f(x/1e6,2)+" mln so‘m":nf(x)+" so‘m";
+const WY=[["2021/22",[5.6,3.6,3.2,5.3,10.0]],["2022/23",[7.4,0.6,-2.7,4.8,14.1]],["2023/24",[10.4,3.5,4.3,4.0,10.2]],["2024/25",[7.7,-0.1,1.6,4.7,11.2]],["2025/26",[7.5,4.2,1.1,8.4,11.7]]];
+const MT=[7.5,1.8,0.2,2.9,9.3],AMP=[4.3,3.1,3.0,3.5,4.4];
+const MN=["Noyabr (16–30)","Dekabr","Yanvar","Fevral","Mart"],MD=[15,31,31,28,31];
+const ANCH=[[-31,14.9],[15,MT[0]],[45.5,MT[1]],[76.5,MT[2]],[106,MT[3]],[135.5,MT[4]],[166,17.7]];
+const tday=x=>{let i=0;while(i<ANCH.length-2&&x>ANCH[i+1][0])i++;const[a,ta]=ANCH[i],[b,tb]=ANCH[i+1];return ta+(x-a)/(b-a)*(tb-ta)};
+const TIN=20,HD=-14;
+function season(){PN=+$("pn").value;$("pnV").textContent=PN+"\u00a0kVt";const ta=+$("ta").value,tw=+$("tw").value,HQ=+$("hq").value,H=HQ/(TIN-HD);
+ $("hQv").textContent=HQ+"\u00a0kVt";
+ const r=calc(ta,tw,PN),load=Math.max(0,H*(TIN-ta)),hp=r.ok?Math.min(load,r.p):0,ten=load-hp,el=(r.ok?hp/r.cop:0)+ten;
+ $("nT").textContent=`Hozir: ko‘cha ${ta>0?"+":""}${ta}\u00a0°C, podacha ${tw}\u00a0°C`;
+ $("n1").textContent=f(load)+" kVt";
+ $("n2").innerHTML=ten>0.05?`${f(hp)} kVt + TEN ${f(ten)} kVt<small>nasos yetmaydi</small>`:`${f(hp)} kVt<small>quvvatining ${Math.round(hp/(r.p||1)*100)} % i · COP ${f(r.cop,2)}</small>`;
+ $("n3").innerHTML=`${nf(el*24)} kVt·soat<small>≈ ${nf(bill(el*24*30)/30)} so‘m</small>`;
+ $("n4").innerHTML=`${mln(bill(el*24*30))}<small>${nf(el*24*30)} kVt·soat</small>`;
+ const R=[];
+ for(let k=0;k<5;k++){let e=0,ht=0,tn=0;const st=k===0?16:1,len=k===0?30:MD[k];
+  for(let d=st;d<=len;d++){const day=(k===0?0:[30,61,92,120][k-1])+d,tm=tday(day),A=AMP[k];
+   for(const[dt,w]of[[-4-A,.0625],[-4,.125],[-4+A,.0625],[-A,.125],[0,.25],[A,.125],[4-A,.0625],[4,.125],[4+A,.0625]]){const t=tm+dt,L=Math.max(0,H*(TIN-t)),h=calc(t,tw,PN),hh=Math.min(L,h.p);e+=w*24*(hh/h.cop+L-hh);ht+=w*24*L;tn+=w*24*(L-hh)}}
+  R.push({n:MN[k],d:k===0?15:MD[k],t:MT[k],a:AMP[k],el:e,cop:ht/e,cost:bill(e),ten:tn>0.03*e})}
+ const sE=R.reduce((a,x)=>a+x.el,0),sC=R.reduce((a,x)=>a+x.cost,0);
+ $("mL").innerHTML=R.map(x=>`<div class="kl"><span>${x.n}${x.ten?" ⚡":""}</span><b>${mln(x.cost)}<small>${nf(x.el)} kVt·soat · kuniga ${nf(x.el/x.d)}</small></b></div>`).join("")+
+  `<div class="kl tot"><span>Mavsum jami</span><b>${mln(sC)}<small>${nf(sE)} kVt·soat<br>oyiga o‘rtacha ${mln(sC/4.5)}</small></b></div>`+(R.some(x=>x.ten)?`<div class="sm">⚡ — sovuq kunlarda nasos yetmaydi, TEN qo‘shiladi.</div>`:"");
+ $("eT").innerHTML=`<thead><tr><th>Oy</th><th>O‘rt.</th><th>Kecha</th><th>COP</th><th>kVt·soat</th></tr></thead><tbody>`+R.map(x=>`<tr><td>${x.n.replace(" (16–30)","*")}</td><td>${x.t>0?"+":""}${f(x.t)}°</td><td>${x.t-x.a>0?"+":""}${f(x.t-x.a)}°</td><td>${f(x.cop,2)}</td><td>${nf(x.el)}</td></tr>`).join("")+`</tbody>`;
+ let pv=0;$("eTar").innerHTML=`<thead><tr><th>Oylik sarf, kVt·soat</th><th>Narx, so‘m</th></tr></thead><tbody>`+TAR.map(([lim,pr])=>{const t=`${nf(pv+1)}–${lim===Infinity?"…":nf(lim)}`;pv=lim;return`<tr><td>${t}</td><td>${nf(pr)}</td></tr>`}).join("")+`</tbody>`}
+$("eW").innerHTML=`<thead><tr><th>Qish</th><th>Noy</th><th>Dek</th><th>Yan</th><th>Fev</th><th>Mar</th></tr></thead><tbody>`+WY.map(([y,v])=>`<tr><td>${y}</td>${v.map(t=>`<td>${t>0?"+":""}${f(t)}</td>`).join("")}</tr>`).join("")+`<tr class="av"><td>Me’yor</td>${MT.map(t=>`<td>${t>0?"+":""}${f(t)}</td>`).join("")}</tr></tbody>`;
+$("tw").addEventListener("input",season);$("ta").addEventListener("input",season);$("hq").addEventListener("input",season);$("pn").addEventListener("input",()=>{season();draw()});
+document.querySelectorAll('.sb[data-t="tw"],.sb[data-t="ta"],.sb[data-t="hq"]').forEach(b=>b.addEventListener("click",()=>setTimeout(season)));
+document.querySelectorAll('.sb[data-t="pn"]').forEach(b=>b.addEventListener("click",()=>setTimeout(()=>{season();draw()})));
+
+/* jadvallar: 3D karusel */
+(()=>{const car=$("car"),sl=[...car.querySelectorAll(".sl")],D=$("cD");let cur=0;
+ D.innerHTML=sl.map((_,i)=>`<button aria-label="${i+1}-rasm"></button>`).join("");const db=[...D.children];
+ const go=i=>{i=Math.max(0,Math.min(sl.length-1,i));sl[i].scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"})};
+ let tk=false;const fx=()=>{tk=false;const r=car.getBoundingClientRect(),cx=r.left+r.width/2;let best=0,bd=1e9;
+  sl.forEach((s,i)=>{const b=s.getBoundingClientRect(),d=(b.left+b.width/2-cx)/b.width;if(Math.abs(d)<bd){bd=Math.abs(d);best=i}
+   const a=Math.max(-1.4,Math.min(1.4,d));s.firstElementChild.style.transform=`rotateY(${-a*28}deg) scale(${1-Math.min(1,Math.abs(a))*.16})`;s.firstElementChild.style.opacity=1-Math.min(1,Math.abs(a))*.45;s.firstElementChild.style.filter=`brightness(${1-Math.min(1,Math.abs(a))*.2})`});
+  cur=best;db.forEach((b,i)=>b.setAttribute("aria-current",i===cur));$("cC").textContent=`${cur+1}/${sl.length} · ${sl[cur].dataset.c}`;const tp=sl[cur].querySelector("template");$("cX").innerHTML=tp?tp.innerHTML:""};
+ car.addEventListener("scroll",()=>{if(!tk){tk=true;requestAnimationFrame(fx)}},{passive:true});addEventListener("resize",fx);fx();
+ $("cP").addEventListener("click",()=>go(cur-1));$("cN").addEventListener("click",()=>go(cur+1));db.forEach((b,i)=>b.addEventListener("click",()=>go(i)));
+ car.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(cur+1)}if(e.key==="ArrowLeft"){e.preventDefault();go(cur-1)}});
+ const lb=$("lb"),li=lb.querySelector("img");sl.forEach((s,i)=>s.querySelector("img").addEventListener("click",e=>{if(i!==cur){go(i);return}li.src=e.target.src;li.alt=e.target.alt;lb.classList.add("on")}));
+ lb.addEventListener("click",()=>lb.classList.remove("on"));addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("on")})})();
+draw();tick();season();
 }
 </script>
 <style>
